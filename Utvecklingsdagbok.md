@@ -18,3 +18,13 @@ Jag har lärt mig hur man implementerar symboler och olika fonts på sin hemsida
 
 ## Vad ska jag göra nästa gång?
 Nästa gång ska jag göra klart min första sida och sedan jobba på att förbättra den.
+
+# 2018-02-09
+## Vad har jag gjort idag?
+Jag har gjort klart min första sida och gjort flera förbättringar till den och har börjat planera vad jag ska göra på min nästa sida.
+
+## Vad har jag lärt mig/vad var svårt?
+Jag har förbättrat min förmåga inom att formatera CSS:en så den blir mer läsbar. Det som var svårt var att få hemsidan att fungera väl på mobilen när jag testa.
+
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag börja arbeta på min andra sida och kanske förbättra min originella.
