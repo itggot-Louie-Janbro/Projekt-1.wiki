@@ -28,3 +28,13 @@ Jag har förbättrat min förmåga inom att formatera CSS:en så den blir mer l�
 
 ## Vad ska jag göra nästa gång?
 Nästa gång ska jag börja arbeta på min andra sida och kanske förbättra min originella.
+
+# 2018-03-16
+## Vad har jag gjort idag?
+Jag har börjat arbeta med min hemsida igen, jag photoshoppade och satte på en profilbild till min hemsida. Sedan försökte jag också få stasis att fungera vilket gick ok, men jag måste fixa mycket av min CSS.
+
+## Vad har jag lärt mig/vad var svårt?
+Jag har lärt mig (igen) hur man använder photoshop för att på ett bra sätt formatera bilder för sin hemsida. Jag försökte också få stasis att fungera på min hemsida vilket jag lyckades med men det var väldigt svårt.
+
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag fixa min CSS så den fungerar med min stasis, dessutom ska jag se om jag kanske kan ändra på mitt färgscheme på hemsidan, eftersom att jag tycker den ser lite ful ut.
